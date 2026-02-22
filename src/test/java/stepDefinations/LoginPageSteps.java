@@ -18,13 +18,13 @@ public class LoginPageSteps {
 		System.out.println("LoginPage Titile is: "+loginPageTitle);
 	}
 
-	@When("user enters the userId {string}")
+	@When("user enters the {string}")
 	public void user_enters_the_user_id(String userName) {
 		loginPage.enterUsername(userName);
 
 	}
 
-	@When("user enters the password {string}")
+	@When("user enters the {string}")
 	public void user_enters_the_password(String password) {
 		loginPage.enterPassword(password);
 
