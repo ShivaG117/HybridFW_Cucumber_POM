@@ -16,12 +16,7 @@ public class HomePageSteps {
 
 	@Given("user is on HomePage")
 	public void user_is_on_home_page() {
-		if(homePage.isHomePageLoaded()) {
-			Assert.assertTrue(true);
-		}
-		else {
-			Assert.assertTrue(false);
-		}
+        Assert.assertTrue(homePage.isHomePageLoaded());
 //		DriverFactory.getDriver().get("https://demo.guru99.com/V1/index.php");
 	}
 

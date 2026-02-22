@@ -1,0 +1,6 @@
+application:
+  browser: chrome
+  TARGET_URL: "https://demo.guru99.com/V1/index.php"
+  USER_CREDENTIALS:
+    USER_ID: "mngr26593"
+    PASSWORD: "12!@"
